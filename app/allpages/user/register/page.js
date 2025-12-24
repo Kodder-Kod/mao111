@@ -51,7 +51,7 @@ const Register = () => {
       try {
         await sendEmailVerification(user, {
           handleCodeInApp: true,
-          url: "https://chisendwebpos001.firebaseapp.com",
+          url: "https://chisendposproduction001.firebaseapp.com",
         });
       } catch (err) {
         console.log("Verification email error:", err);

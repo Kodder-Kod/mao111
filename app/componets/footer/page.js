@@ -45,7 +45,7 @@ const Footer = () => {
       
         {/* Additional Info */}
         <div className="text-sm text-center md:text-right">
-          <a href="https://chisend.vercel.app" className="font-bold text-sm hover:text-blue-400 flex items-center justify-center md:justify-end">
+          <a href="https://chisend.co.ke" className="font-bold text-sm hover:text-blue-400 flex items-center justify-center md:justify-end">
             <FaGlobe className="mr-2" />
             Designed by Chisend
           </a>
